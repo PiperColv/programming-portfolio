@@ -7,16 +7,15 @@
 [Link to Source Code](https://github.com/PiperColv/programming-portfolio/blob/main/src/Calculator/Calculator.pde)
 
 ## Overview
-[Write 2–3 sentences explaining what you are building
-and what a user can do with it.]
+[The calculator is a helpful application that helps you calculate things you can't mentally do. It can solve mostly simple math equations for you.]
 
 ## Current Status
 Working:
-- [A feature you have tested]
-- [Another feature you have tested]
+- [I've tested the buttons and the keys.]
+- [The number displays work as well.]
 
 Still in progress:
-- [A requirement you are finishing]
+- [The percentage doesn't really work with the equation.]
 
 ## How to Run
 Built with Processing.
@@ -27,10 +26,10 @@ project folder and main .pde file to open and run.]
 
 ## Controls
 Mouse:
-[Explain how to use the buttons.]
+[You simply type certain buttons on your keyboard or just click on the buttons with your mouse.]
 
 Keyboard:
-All the number keys work, along with +, -, =, C, sq root, %, +/-, and decimal
+All the number keys work, along with +, -, =, C, sq root, +/-, and decimal
 
 ## Project Files
 [Identify the main sketch and other tabs or assets
