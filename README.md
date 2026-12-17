@@ -48,6 +48,7 @@ and actual result.]
 
 <img width="901" height="500" alt="Screenshot 2026-12-15 at 8 00 35 AM" src="https://github.com/user-attachments/assets/58dbcdcb-aafb-43ba-ae7d-c7322a6f012d" />
 
+[Link to Main Tab](https://github.com/PiperColv/programming-portfolio/blob/main/src/DancingMan/DancingMan.pde)
 
 ### Hangman spinoff:
 1. Randomly generate a word
