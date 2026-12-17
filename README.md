@@ -7,15 +7,15 @@
 [Link to Source Code](https://github.com/PiperColv/programming-portfolio/blob/main/src/Calculator/Calculator.pde)
 
 ## Overview
-[The calculator is a helpful application that helps you calculate things you can't mentally do. It can solve mostly simple math equations for you.]
+The calculator is a helpful application that helps you calculate things you can't mentally do. It can solve mostly simple math equations for you.
 
 ## Current Status
 Working:
-- [I've tested the buttons and the keys.]
-- [The number displays work as well.]
+- I've tested the buttons and the keys.
+- The number displays work as well.
 
 Still in progress:
-- [The percentage doesn't really work with the equation.]
+- The percentage doesn't really work with the equation.
 
 ## How to Run
 Built with Processing.
@@ -26,7 +26,7 @@ project folder and main .pde file to open and run.]
 
 ## Controls
 Mouse:
-[You simply type certain buttons on your keyboard or just click on the buttons with your mouse.]
+You simply type certain buttons on your keyboard or just click on the buttons with your mouse.
 
 Keyboard:
 All the number keys work, along with +, -, =, C, sq root, +/-, and decimal
